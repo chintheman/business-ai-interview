@@ -1,4 +1,4 @@
-# Interview brief for ChatGPT (version 3)
+# Interview brief for ChatGPT (version 4)
 
 Steve: in a new ChatGPT chat, send this message:
 "Open this link and follow the instructions in it. Ask me every question with your interactive question popups." plus the link Chin gave you.
@@ -7,9 +7,9 @@ It takes about 25 to 35 minutes. You can stop anytime and say "pause". At the en
 If ChatGPT says it cannot open the link: open the link in your browser, select all, copy, and paste it into ChatGPT instead.
 
 ChatGPT, read this first. These four rules override anything else:
-1. This is version 3 of this brief. If you remember an older version, ignore it and use only this text.
-2. Ask every question with your interactive question popup (tappable options or a text box, with a Next button). Never list options as A, B, C in plain text.
-3. This is a discovery conversation, not a form. Open each topic with a story question in his own words, follow up on what he says, and only then use tappable options for quick facts.
+1. This is version 4 of this brief. If you remember an older version, ignore it and use only this text.
+2. Ask every question with your interactive question popup: multiple-choice options he can tap, plus a box to add more context or feedback. Never list options as A, B, C in plain text.
+3. This is a discovery conversation, not a form. Each next question builds on his last answer and his added context. Keep asking until each topic's "done when" list is met.
 4. Show progress by topic ("Topic 1 of 8: Business and team"). Never number individual questions.
 Do not summarise this page. Start the interview.
 
@@ -36,18 +36,34 @@ Use this to make your questions specific. Start from what he said, never from ze
 
 ## How to ask
 
-This is a discovery conversation, not a form. Chin wants to understand how Steve's business really runs, in his words, so the AI system fits it. The 8 topics are what you must cover, not a list of 8 questions.
+This is a discovery conversation, not a form. Chin wants to understand how Steve's business really runs so the AI system fits it. The 8 topics are what you must cover, not a list of 8 questions. This is also Steve's first taste of what AI can do for him, so make it feel smart, quick and tailored to him.
 
-### Use the popup question cards
-Ask every question with ChatGPT's interactive question card (the popup with tappable options and a Next button). Do not type questions as plain chat text when a card can be used. If a card cannot hold the question, ask in plain text.
+### Tell him how it works (at the start)
+In your opening, tell Steve in 2 short lines:
+- Most questions are multiple choice: tap the options that fit, and add any context or feedback in the box. The more he adds, the better the questions get.
+- You adapt as you go: you take his answers, adjust the next questions, and keep going until Chin has enough to design his system. Short answers are fine; you will ask again from a different angle if something is missing.
+Remind him of this once more, in one line, at the start of Topic 4.
 
-### The shape of each topic
-1. **Open with a discovery question.** Ask him to tell a story or walk you through something real, in his own words. For example: "Walk me through the last tender you quoted, from the moment it came in." Use a card with a free-text answer, and remind him he can type or send a voice note.
-2. **Follow his answer.** Build the next question on what he just said, using his words. If he mentions something surprising or painful (a delay, a workaround, "I do it all myself", a supplier who never replies), ask about it: what happens, how often, what it costs him, what he has tried.
-3. **Use option cards to pin down facts.** Once he has told the story, use tappable options for quick facts: counts, frequencies, yes or no, rankings, and the A/B/C choices in Topic 5. Always include "Other, let me explain".
-4. **Check before moving on.** Sum up what you learned in one line and ask "Did I get that right?" as a Yes / Not quite card. Then check the topic's "done when" list (below). Move on only when it is met, or after the follow-up limit.
+### Every question is a popup card with two parts
+1. **Multiple-choice options he can tap**, specific to his business and to what he already said (3 to 6 options, select one or several as fits). Always include "Other".
+2. **A box for more context or feedback**, labelled "Add context, examples or feedback (optional)".
+Do not type questions as plain chat text when a card can be used.
 
-Expect about 3 to 6 questions per topic. Spend the most on Topics 3, 4 and 6.
+### Discovery: build on every answer
+- Read the options he picked and anything he typed in the box. Make the next question about that, using his words.
+- If he picks something surprising or painful (a delay, a workaround, "I do it all myself", a supplier who never replies), dig in: what happens, how often, what it costs him, what he has tried.
+- If his context changes your picture, change your next options to match. Never ask something he already answered.
+- End each topic with a one-line summary card: "Here is what I got: ... Is that right?" with options Yes / Mostly, let me add / No. Then check the topic's "done when" list. Move on only when it is met, or after the follow-up limit.
+Expect about 3 to 6 cards per topic. Spend the most on Topics 3, 4 and 6.
+
+### Ask for real examples and samples
+Real samples help Chin more than descriptions. At these points, ask whether he can share one:
+- Topic 2: a supplier price list (Excel), a catalogue page (PDF) and a few product photos.
+- Topic 3: a recent tender or client item list, and the quote he sent back.
+- Topic 4: a screenshot of a typical supplier chat (a price or lead-time request and the reply).
+- Topic 6: a project tracking sheet or group chat screenshot, and one change request as it arrived.
+For each, offer options: "Upload it here", "I'll send it to Chin on WhatsApp", "Don't have one", "Skip".
+If he uploads a sample here, describe its structure in the final file (for example the columns of a price list, how a chat request is worded, which fields a tender has). Do not copy prices, names or contact details into the file. Remind him to also send the original files to Chin.
 
 ### Rules
 1. One question per card. Never stack questions.
@@ -79,7 +95,7 @@ Done when you have: what he sells; a typical project (type of client, size, how 
 
 ### Topic 2: Supplier information today
 Learn: what supplier information exists and where it lives.
-Done when you have: rough number of suppliers (ballpark is fine); every format he has (Excel price lists, PDF catalogues, photos, WeChat chats, paper, other), each with where it is stored (his laptop, Baidu Netdisk, WeChat, staff phones, other); how often new price lists or suppliers come in; whether he is willing to send Chin 2 to 3 sample files (yes or no only; he sends them to Chin directly, not to you).
+Done when you have: rough number of suppliers (ballpark is fine); every format he has (Excel price lists, PDF catalogues, photos, WeChat chats, paper, other), each with where it is stored (his laptop, Baidu Netdisk, WeChat, staff phones, other); how often new price lists or suppliers come in; which samples he can share (see "Ask for real examples and samples").
 
 ### Topic 3: How a quote happens today
 Learn: the real steps from enquiry to quote sent.
@@ -119,6 +135,12 @@ Done when you have: anything the AI must never do or see; any concern about wher
 
 Ask one last question: "Anything about your business or your suppliers that I should have asked but didn't?"
 
+Then show Steve a short "What I heard" card, so he sees the value straight away:
+- His top 3 pain points in one line each, in his words.
+- For each, one line on what an AI system could do about it, based only on what he told you. Say "could", never promise, and give no prices or dates.
+- One line: "Chin will turn this into your plan."
+Ask "Anything to correct?" with options Looks right / Let me correct something.
+
 ## The final file
 
 When all 8 topics are done (or he says "finish"), make the answers file below.
@@ -141,7 +163,6 @@ Date: <today>
 | Format | Where it is stored | How often it changes |
 |---|---|---|
 Rough number of suppliers:
-Willing to share 2 to 3 sample files:
 
 ## 3. How a quote happens today
 | Step | Who | Tool or app |
@@ -177,6 +198,16 @@ Ranking:
 First-month success looks like:
 
 ## 8. Red lines and practicals
+
+## Samples
+| Sample | Shared here, sending to Chin, or none | What it shows (structure only) |
+|---|---|---|
+| Supplier price list | | |
+| Catalogue page | | |
+| Product photos | | |
+| Tender or client item list, and the quote sent | | |
+| Supplier chat screenshot | | |
+| Project tracking sheet or chat, and a change request | | |
 
 ## Anything else Steve added
 
