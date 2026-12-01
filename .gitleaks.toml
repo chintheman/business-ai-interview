@@ -1,0 +1,12 @@
+# Secret scan rules for this repo (added 2026-11-25). Uses gitleaks' default rules.
+# Saved public web pages from research runs are allowed: they hold sites' own public keys, not ours.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Saved public web pages and downloaded public docs from research runs"
+paths = [
+  '''research/.*/pages/.*''',
+  '''research/.*\.raw\.html''',
+  '''research/.*/downloads/.*''',
+]

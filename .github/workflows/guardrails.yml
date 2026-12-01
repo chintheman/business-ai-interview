@@ -1,0 +1,65 @@
+# Guardrails: runs on every pull request and on pushes to main (was every push, cut 2026-11-28 to save Actions minutes; branch pushes are scanned when the PR opens) (added 2026-11-25, Chin approved "set up github guardrails"
+# ). A red cross means a secret was committed: remove it and rotate the key.
+name: guardrails
+on:
+  push:
+    branches: [main]
+  pull_request:
+# A newer push to the same pull request cancels the older run (PR scans cover base..head, so nothing is skipped).
+# Pushes to main never cancel each other: each scans only its own new commits, so a cancel would leave a gap.
+concurrency:
+  group: guardrails-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+permissions:
+  contents: read
+jobs:
+  secret-scan:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks 8.18.4
+        run: |
+          curl -sSL -o gl.tgz https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz
+          tar -xzf gl.tgz gitleaks
+      - name: Scan for secrets
+        run: |
+          # Scan the commits this push actually adds, not the whole history: the
+          # repo already carries reviewed older findings (listed in .gitleaksignore),
+          # and re-flagging them on every push would keep this check permanently red.
+          # Gitleaks fingerprints are anchored to line numbers, so a reformatted file
+          # silently stops matching its ignore entry: only scan what is new.
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+            head="${{ github.event.pull_request.head.sha }}"
+          else
+            base="${{ github.event.before }}"
+            head="${{ github.sha }}"
+          fi
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+            # New branch: GitHub sends an all-zero parent. Compare against the
+            # default branch instead of scanning every commit ever made, so old
+            # reviewed findings cannot turn a fresh snapshot branch red. Every
+            # line this branch introduces is still scanned.
+            if ! git rev-parse --verify -q origin/main >/dev/null 2>&1; then
+              git fetch -q origin main:refs/remotes/origin/main 2>/dev/null || true
+            fi
+            base=$(git merge-base origin/main "$head" 2>/dev/null || true)
+          fi
+          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+            echo "No usable base commit (unrelated history): scanning the full history."
+            ./gitleaks detect --source . --config .gitleaks.toml --redact --verbose
+          else
+            echo "Scanning commits ${base}..${head}"
+            ./gitleaks detect --source . --config .gitleaks.toml --redact --verbose --log-opts="${base}..${head}"
+          fi
+
+  references:
+    # REFERENCES.md format (every design, doc and mockup made for this work; rules in claude-config
+    # docs/references.md). Added 2026-11-26.
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: REFERENCES.md format
+        run: python3 .github/scripts/check_references.py REFERENCES.md
