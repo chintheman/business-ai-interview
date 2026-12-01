@@ -1,11 +1,7 @@
-# <project>
+# Business AI interview
 
-Made from chintheman/project-repo-template. Read STATE.md first. Add a row for this repo in hermesboat69/_system/SESSION-MAP.md.
+A brief that a ChatGPT chat follows to interview a business owner about their work, so we can design an AI system that fits it.
 
-## Project standard
+Start here: [interview.md](interview.md)
 
-If this repo belongs to a claude.ai Project, paste the block in docs/project-standard.md into that project's Instructions and set the models as it says. Master copy: chintheman/claude-config docs/project-standard.md.
-
-## Adding this project to the board
-
-When this repo becomes a new project, the Chief of Staff follows "Adding a project" in the README of chintheman/project-board (table row, inbox folder, next free check time, Monday check, ledger row). Nothing for you to do here.
+Raw text for ChatGPT: https://raw.githubusercontent.com/chintheman/business-ai-interview/main/interview.md
