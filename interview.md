@@ -76,6 +76,7 @@ Done when you have:
 - Whether he or his suppliers already use WeCom, and whether suppliers would accept a message from a WeCom business account.
 - For Baidu Netdisk: what is stored there, who owns the account, and whether staff share folders.
 - Whether he uses WeChat on a computer or only on phones.
+- Every app used to share files, price lists or documents with partners (Baidu Netdisk, WeChat file transfer, Tencent Docs, WPS, email, other). Chin will research how to connect each one, so get the exact app names.
 
 ### Topic 5: What the AI is allowed to do on its own
 Learn: his comfort level, action by action.
@@ -129,7 +130,7 @@ Typical time per quote:
 Slowest step:
 
 ## 4. China platforms and partners
-| Platform | Whose account | Main use | Messages per week |
+| Platform or app (exact name) | Whose account | Chat or files | Messages per week |
 |---|---|---|---|
 WeCom status:
 Baidu Netdisk:
