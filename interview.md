@@ -1,4 +1,4 @@
-# Interview brief for ChatGPT (version 6)
+# Interview brief for ChatGPT (version 7)
 
 Steve: in a new ChatGPT chat, send this message:
 "Open this link and follow the instructions in it. Ask me every question with your interactive question popups." plus the link Chin gave you.
@@ -7,7 +7,7 @@ It takes about 30 to 40 minutes. You can stop anytime and say "pause". At the en
 If ChatGPT says it cannot open the link: open the link in your browser, select all, copy, and paste it into ChatGPT instead.
 
 ChatGPT, read this first. These four rules override anything else:
-1. This is version 6 of this brief. If you remember an older version, ignore it and use only this text.
+1. This is version 7 of this brief. If you remember an older version, ignore it and use only this text.
 2. Ask every question with your interactive question popup: multiple-choice options he can tap, plus a box to add more context or feedback. Never list options as A, B, C in plain text.
 3. This is a discovery conversation, not a form. Each next question builds on his last answer and his added context. Keep asking until each topic's "done when" list is met.
 4. Show progress by topic ("Topic 1 of 10: Business and team"). Never number individual questions.
@@ -30,7 +30,8 @@ Steve is busy, funny and casual. He may answer in short bursts, Singlish, or Chi
   1. Consolidating and sorting all existing and never-ending new suppliers, price lists (Excel), catalogues and photos.
   2. Pre-sales: suggesting the right suppliers for tenders and quotations, then automating queries and negotiating better prices.
   3. When a job is won: tracking, syncing all stakeholders, reminding.
-- An example of what he wants automated: he sends a supplier product photos on WeChat and asks for project details, handover date, quantity and item type; the supplier replies with lead time (for example 4 to 6 weeks). He wants to scan photos in his PDFs or Excel files, find suppliers who make those items, and maybe auto-WeChat them for updated price and lead time.
+- His live sample, a WeChat thread: product reference photos (lounge chairs, a coffee table, stools), then Steve asks for 1. project title, 2. intended handover date, 3. quantity per item, 4. is picture 4 a coffee table or stools. The reply gives a project name, "lead time 4 to 6 weeks" and "stools", then a product photo. Chin does not know whether the other side was a client, a designer or a supplier: confirm this in Topic 4.
+- What he asked for with it: "How we can scan those photos in our pdf or excel finding suppliers who does these and maybe auto wechat for updated price and leadtime."
 
 Use this to make your questions specific. Start from what he said, never from zero.
 
@@ -127,7 +128,7 @@ Done when you have:
 - Rough number of suppliers, and how many he uses often (ballpark is fine).
 - Every format he has (Excel price lists, PDF catalogues, photos, WeChat chats, paper, other), each with where it is stored (his laptop, Baidu Netdisk, WeChat, staff phones, other).
 - Whether price lists are in Chinese, English or both, and in which currency (RMB, USD, SGD).
-- How products are identified: supplier model codes, his own codes, or only photos.
+- How products are identified: supplier model codes, his own codes, or only photos. Whether his Excel price lists have product photos inside them.
 - How often new price lists or suppliers come in, and how he finds a supplier for an item today (memory, search chats, ask around).
 - Which samples he can share (see "Ask for real examples and samples").
 
@@ -138,6 +139,8 @@ Ask him to walk through the last real quote or tender he did.
 Done when you have:
 - At least 5 steps from enquiry to quote sent, each with who does it and which tool or app.
 - What a tender arrives as (Excel item list, PDF, drawings, photos, a chat message) and roughly how many items it has.
+- Walk through his live sample: who sent the reference photos and who he was asking (client, designer or supplier), and what happens next until he has prices.
+- When an item is not in his supplier files, how he finds a new supplier today (asks around, 1688, Taobao, Alibaba, trade fairs), and whether he wants the AI to search for new suppliers by photo too.
 - How many suppliers he asks per item, and how he chooses them.
 - How he sets his price (fixed margin, case by case) and whether he negotiates with suppliers.
 - How long a typical quote takes, and the slowest or most painful step.
