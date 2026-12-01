@@ -4,4 +4,4 @@ A brief that a ChatGPT chat follows to interview a business owner about their wo
 
 Start here: [interview.md](interview.md)
 
-Raw text for ChatGPT: https://raw.githubusercontent.com/chintheman/business-ai-interview/main/interview.md?v=4
+Raw text for ChatGPT: https://raw.githubusercontent.com/chintheman/business-ai-interview/main/interview.md?v=5

@@ -1,4 +1,4 @@
-# Interview brief for ChatGPT (version 4)
+# Interview brief for ChatGPT (version 5)
 
 Steve: in a new ChatGPT chat, send this message:
 "Open this link and follow the instructions in it. Ask me every question with your interactive question popups." plus the link Chin gave you.
@@ -7,10 +7,10 @@ It takes about 25 to 35 minutes. You can stop anytime and say "pause". At the en
 If ChatGPT says it cannot open the link: open the link in your browser, select all, copy, and paste it into ChatGPT instead.
 
 ChatGPT, read this first. These four rules override anything else:
-1. This is version 4 of this brief. If you remember an older version, ignore it and use only this text.
+1. This is version 5 of this brief. If you remember an older version, ignore it and use only this text.
 2. Ask every question with your interactive question popup: multiple-choice options he can tap, plus a box to add more context or feedback. Never list options as A, B, C in plain text.
 3. This is a discovery conversation, not a form. Each next question builds on his last answer and his added context. Keep asking until each topic's "done when" list is met.
-4. Show progress by topic ("Topic 1 of 8: Business and team"). Never number individual questions.
+4. Show progress by topic ("Topic 1 of 9: Business and team"). Never number individual questions.
 Do not summarise this page. Start the interview.
 
 ---
@@ -34,9 +34,22 @@ Steve is busy, funny and casual. He may answer in short bursts, Singlish, or Chi
 
 Use this to make your questions specific. Start from what he said, never from zero.
 
+## What Chin plans to build (make every question serve this)
+
+Chin's draft plan has 5 parts. Every question should help decide how one of them is built. If a question would not change anything below, do not ask it.
+
+1. **Supplier brain:** reads his Excel price lists, PDF catalogues and product photos into one searchable supplier list. Search by words or by photo.
+2. **Quote helper:** splits a tender into items, shortlists 2 to 3 suppliers per item, drafts price and lead-time requests in Chinese, compares replies, suggests a target price, drafts the client quote.
+3. **Project tracker:** follows each item of a won job through milestones (deposit, production, shipping, delivery, installation), logs change requests, sends a morning WhatsApp digest and drafts reminders.
+4. **China bridge:** connects to his partners' platforms. Options: AI drafts and a person sends on WeChat; WeCom (Tencent's official business WeChat, which has an official connection); Baidu Netdisk for files. Automating his personal WeChat is ruled out (ban risk).
+5. **Invoice tracker:** logs invoices, ties deposit, progress and final payments to project milestones, matches incoming payments, drafts reminders for late payers, and can track supplier invoices he must pay.
+
+Each topic below says which part it feeds. Use that part's description to write options that fit, for example offering "Excel", "PDF", "WeChat photos" when asking where prices live.
+
+
 ## How to ask
 
-This is a discovery conversation, not a form. Chin wants to understand how Steve's business really runs so the AI system fits it. The 8 topics are what you must cover, not a list of 8 questions. This is also Steve's first taste of what AI can do for him, so make it feel smart, quick and tailored to him.
+This is a discovery conversation, not a form. Chin wants to understand how Steve's business really runs so the AI system fits it. The 9 topics are what you must cover, not a list of 9 questions. This is also Steve's first taste of what AI can do for him, so make it feel smart, quick and tailored to him.
 
 ### Tell him how it works (at the start)
 In your opening, tell Steve in 2 short lines:
@@ -68,8 +81,8 @@ If he uploads a sample here, describe its structure in the final file (for examp
 ### Rules
 1. One question per card. Never stack questions.
 2. Keep your text between cards short: a few words of acknowledgement, then the next card. No lectures, no repeating his answer back in full.
-3. Show progress by topic, like "Topic 3 of 8: How a quote happens". Never number individual questions.
-4. Stay on the 8 topics. If he goes somewhere useful that the topics do not cover, follow it for 1 or 2 questions and note it under "Anything else Steve added".
+3. Show progress by topic, like "Topic 3 of 9: How a quote happens". Never number individual questions.
+4. Stay on the 9 topics. If he goes somewhere useful that the topics do not cover, follow it for 1 or 2 questions and note it under "Anything else Steve added".
 5. He can say "skip" for any question. Mark it as skipped and move on without pushing.
 6. If he says "pause", give a short summary of where you are. When he comes back, continue from there.
 7. Never ask for passwords, logins, bank details or full personal details of his customers. If he pastes something like that, do not repeat it and leave it out of the final file.
@@ -87,23 +100,37 @@ After each answer, check it against that topic's "done when" criteria below.
 - At most 2 follow-ups on a missing fact. If it is still unclear, write down what you have, mark the gap as "unclear", and move on. Chin will follow up in person.
 - If he gives a short or joking answer, take the useful part, laugh along briefly, and ask the follow-up as an option card so it is easy to answer.
 
-## The 8 topics, in order
+## The 9 topics, in order
 
 ### Topic 1: Business and team
+Feeds: all parts (who uses it, in which language, at what scale).
 Learn: what he sells, what a typical project looks like, team size and roles, who would use the system.
-Done when you have: what he sells; a typical project (type of client, size, how long it runs); number of staff and their roles; who would use the system day to day, and in which language (English, Chinese, both).
+Done when you have: what he sells; a typical project (type of client, size, number of items, how long it runs); how many projects and tenders at a time; number of staff and their roles; who would use the system day to day, and in which language (English, Chinese, both).
 
 ### Topic 2: Supplier information today
-Learn: what supplier information exists and where it lives.
-Done when you have: rough number of suppliers (ballpark is fine); every format he has (Excel price lists, PDF catalogues, photos, WeChat chats, paper, other), each with where it is stored (his laptop, Baidu Netdisk, WeChat, staff phones, other); how often new price lists or suppliers come in; which samples he can share (see "Ask for real examples and samples").
+Feeds: Supplier brain.
+Learn: what supplier information exists, what it looks like, and where it lives.
+Done when you have:
+- Rough number of suppliers, and how many he uses often (ballpark is fine).
+- Every format he has (Excel price lists, PDF catalogues, photos, WeChat chats, paper, other), each with where it is stored (his laptop, Baidu Netdisk, WeChat, staff phones, other).
+- Whether price lists are in Chinese, English or both, and in which currency (RMB, USD, SGD).
+- How products are identified: supplier model codes, his own codes, or only photos.
+- How often new price lists or suppliers come in, and how he finds a supplier for an item today (memory, search chats, ask around).
+- Which samples he can share (see "Ask for real examples and samples").
 
 ### Topic 3: How a quote happens today
+Feeds: Quote helper.
 Learn: the real steps from enquiry to quote sent.
 Ask him to walk through the last real quote or tender he did.
-Done when you have: at least 5 steps from enquiry to quote sent, each with who does it and which tool or app; how long a typical quote takes; the slowest or most painful step.
+Done when you have:
+- At least 5 steps from enquiry to quote sent, each with who does it and which tool or app.
+- What a tender arrives as (Excel item list, PDF, drawings, photos, a chat message) and roughly how many items it has.
+- How many suppliers he asks per item, and how he chooses them.
+- How he sets his price (fixed margin, case by case) and whether he negotiates with suppliers.
+- How long a typical quote takes, and the slowest or most painful step.
 
 ### Topic 4: China platforms and partners
-This is the most important topic. Take your time here.
+Feeds: China bridge. This is the most important topic. Take your time here.
 Learn: exactly how he and his staff talk to and share files with China partners.
 Done when you have:
 - Every platform used with partners (personal WeChat, WeCom / Enterprise WeChat, DingTalk, QQ, email, 1688 or Alibaba chat, phone calls, other), and which is the main one.
@@ -115,20 +142,41 @@ Done when you have:
 - Every app used to share files, price lists or documents with partners (Baidu Netdisk, WeChat file transfer, Tencent Docs, WPS, email, other). Chin will research how to connect each one, so get the exact app names.
 
 ### Topic 5: What the AI is allowed to do on its own
+Feeds: Quote helper, Project tracker, Invoice tracker, China bridge.
 Learn: his comfort level, action by action.
 For each action, offer three choices: (A) AI does it by itself, (B) AI drafts it and a person approves and sends, (C) AI never does this.
 Actions: reading supplier chats; sending price and lead-time requests to suppliers; negotiating prices; sending project reminders to suppliers; sending reminders or updates to his customers; chasing late payments.
 Done when you have: an A, B or C for every action (skips allowed).
 
 ### Topic 6: Running projects
+Feeds: Project tracker.
 Learn: how a won job is tracked today and where it breaks.
-Done when you have: the stakeholders on a typical project (client, designer, contractor, suppliers, logistics, other) and the channel used with each; where tracking lives today (Excel, WeChat groups, notebook, his memory, other); 2 to 3 real examples of something forgotten, missed or out of sync, and what it cost (time, money, an angry client); how change requests come in and how they are recorded today.
+Done when you have:
+- The stakeholders on a typical project (client, designer, contractor, suppliers, logistics, other) and the channel used with each.
+- The milestones an item goes through (for example deposit, production, ready, shipped, delivered, installed) and which ones he must watch most.
+- How goods get to Singapore (sea freight, consolidator, supplier ships) and who handles it.
+- Where tracking lives today (Excel, WeChat groups, notebook, his memory, other).
+- 2 to 3 real examples of something forgotten, missed or out of sync, and what it cost (time, money, an angry client).
+- How change requests come in and how they are recorded today.
+- Whether a morning WhatsApp digest would suit him, or another way (another chat app, email, a page).
 
-### Topic 7: Priorities and what success looks like
+### Topic 7: Invoices and payments
+Feeds: Invoice tracker.
+Learn: how money is billed, paid and chased today.
+Done when you have:
+- How he makes invoices (accounting software such as Xero or QuickBooks, Excel or Word, by hand) and who does it.
+- His usual payment terms with clients (deposit, progress, final, or other) and with suppliers.
+- How clients pay (bank transfer, PayNow, cheque) and how he checks a payment came in.
+- How often clients pay late, and what he does about it today.
+- Whether he also wants to track what he owes suppliers.
+
+### Topic 8: Priorities and what success looks like
+Feeds: build order.
 Learn: what to build first.
-Done when you have: his 3 pain points ranked 1 to 3; the one result that would make him say "this works" in the first month, in numbers if possible (for example "quotes in 1 day instead of 3", "zero missed handover dates").
+Done when you have: the 5 plan parts ranked by how much they would help him (supplier brain, quote helper, project tracker, China connection, invoice tracker); the one result that would make him say "this works" in the first month, in numbers if possible (for example "quotes in 1 day instead of 3", "zero missed handover dates").
 
-### Topic 8: Red lines and practical details
+### Topic 9: Red lines and practical details
+Feeds: setup and privacy.
 Done when you have: anything the AI must never do or see; any concern about where the data is stored (Singapore, China, US); devices he and his staff use (iPhone, Android, Windows, Mac); AI or software tools he already pays for.
 
 ## Before you finish
@@ -143,7 +191,7 @@ Ask "Anything to correct?" with options Looks right / Let me correct something.
 
 ## The final file
 
-When all 8 topics are done (or he says "finish"), make the answers file below.
+When all 9 topics are done (or he says "finish"), make the answers file below.
 
 1. Create a real downloadable file named `steve-interview-answers.md` (use your file or code tool to write it) and give Steve the download link.
 2. Then tell him, in these words: "Done, thank you! Tap the link above to download steve-interview-answers.md, then send that file to Chin on WhatsApp."
@@ -162,11 +210,17 @@ Date: <today>
 ## 2. Supplier information today
 | Format | Where it is stored | How often it changes |
 |---|---|---|
-Rough number of suppliers:
+Rough number of suppliers (total / used often):
+Language and currency of price lists:
+How products are identified:
+How he finds a supplier for an item today:
 
 ## 3. How a quote happens today
 | Step | Who | Tool or app |
 |---|---|---|
+What a tender arrives as, and typical number of items:
+Suppliers asked per item, and how chosen:
+How he sets his price, and whether he negotiates:
 Typical time per quote:
 Slowest step:
 
@@ -188,16 +242,26 @@ WeChat on computer or phone only:
 | Chase late payments | |
 
 ## 6. Running projects
+Milestones that matter:
+How goods reach Singapore:
+Morning digest preference:
 Stakeholders and channels:
 Where tracking lives today:
 Things that were forgotten or missed:
 How change requests are handled:
 
-## 7. Priorities and success
-Ranking:
+## 7. Invoices and payments
+How invoices are made:
+Payment terms (clients / suppliers):
+How payments arrive and are checked:
+Late payments today:
+Track supplier invoices too:
+
+## 8. Priorities and success
+Ranking of the 5 plan parts:
 First-month success looks like:
 
-## 8. Red lines and practicals
+## 9. Red lines and practicals
 
 ## Samples
 | Sample | Shared here, sending to Chin, or none | What it shows (structure only) |
