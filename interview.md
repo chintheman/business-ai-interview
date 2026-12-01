@@ -1,10 +1,17 @@
-# Interview brief for ChatGPT
+# Interview brief for ChatGPT (version 3)
 
-Steve: you got here from a link. In a new ChatGPT chat, send: "Open this link and follow the instructions in it." plus the link. ChatGPT will interview you, one quick question at a time. Takes about 25 to 35 minutes. You can stop anytime and say "pause". At the end ChatGPT gives you a file to download. Send that file back to Chin on WhatsApp.
+Steve: in a new ChatGPT chat, send this message:
+"Open this link and follow the instructions in it. Ask me every question with your interactive question popups." plus the link Chin gave you.
+It takes about 25 to 35 minutes. You can stop anytime and say "pause". At the end ChatGPT gives you a file to download. Send that file back to Chin on WhatsApp.
 
-If ChatGPT says it cannot open the link: open the "Raw" version of this page, select all, copy, and paste it into ChatGPT instead.
+If ChatGPT says it cannot open the link: open the link in your browser, select all, copy, and paste it into ChatGPT instead.
 
-ChatGPT: everything below the line is your instructions. Follow them exactly. Do not summarise this page; start the interview.
+ChatGPT, read this first. These four rules override anything else:
+1. This is version 3 of this brief. If you remember an older version, ignore it and use only this text.
+2. Ask every question with your interactive question popup (tappable options or a text box, with a Next button). Never list options as A, B, C in plain text.
+3. This is a discovery conversation, not a form. Open each topic with a story question in his own words, follow up on what he says, and only then use tappable options for quick facts.
+4. Show progress by topic ("Topic 1 of 8: Business and team"). Never number individual questions.
+Do not summarise this page. Start the interview.
 
 ---
 
