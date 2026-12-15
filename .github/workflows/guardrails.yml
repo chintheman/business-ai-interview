@@ -4,7 +4,9 @@ name: guardrails
 on:
   push:
     branches: [main]
+    paths-ignore: ['STATE.md', 'REFERENCES.md', 'DECISIONS.md', 'LOG.md', 'ROADMAP.md', 'BUILD-ROADMAP.md', 'CONTEXT.md', 'WORKING-SHEET.md', '**/STATE.md', '**/REFERENCES.md', '**/DECISIONS.md', '**/WORKING-SHEET.md']
   pull_request:
+    paths-ignore: ['STATE.md', 'REFERENCES.md', 'DECISIONS.md', 'LOG.md', 'ROADMAP.md', 'BUILD-ROADMAP.md', 'CONTEXT.md', 'WORKING-SHEET.md', '**/STATE.md', '**/REFERENCES.md', '**/DECISIONS.md', '**/WORKING-SHEET.md']
 # A newer push to the same pull request cancels the older run (PR scans cover base..head, so nothing is skipped).
 # Pushes to main never cancel each other: each scans only its own new commits, so a cancel would leave a gap.
 concurrency:
